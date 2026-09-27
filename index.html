@@ -1,134 +1,194 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Designer</title>
+    <title>The Instrument Design Studio</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 </head>
-<body>
-    <div class="header-box">
-        <div class="btn">
-            <!-- dark mode moon -->
-            <i id="theme" class="fas fa-moon"></i>
-        </div>
-        <div class="header">
-            <a href="#" class="header-parts">Work <i class="fas fa-briefcase"></i></a>
-            <a href="#" class="header-parts">About <i class="fas fa-pen"></i></a>
-            <a href="#" class="header-parts">Contract <i class="fas fa-file-alt"></i></a>
-        </div>
-        <div class="time"></div>
-    </div>
-    <div class="title-box">
-        <div class="title-main">
-            <h1><span>the</span> INSTRUMENT DESIGN <span>studio</span></h1>
-        </div>
 
-        <div class="title-reason">
-            <img src="images/20.webp" alt="img">
-            <div class="title">
-                <h5>The Instruments, a fresh design studio vibing out of London. We’ll hook you up with killer branding, turn your design dreams into reality, and build dope websites.</h5>
-                <a href="#" class="wwu-btn">Work with us <i class="fas fa-long-arrow-alt-right"></i></a>
-            </div>
-        </div>
+<body id="top">
 
-        <div class="cards">
-            <a href="#" id="coines">
-                <img id="coines-1" src="images/2.webp" alt="coin">
-                <img id="coines-2" src="images/24.webp" alt="coin">
-                <img id="coines-3" src="images/4.webp" alt="coin">
-                <p>The future of Web3 on Bitcoin</p>
+    <!-- Floating Navigation Bar -->
+    <header class="floating-header" id="floatingHeader">
+        <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle theme">
+            <i class="fas fa-moon"></i>
+        </button>
+
+        <nav class="nav-links" aria-label="Primary Navigation">
+            <a href="#work" class="nav-item">
+                <span>Work</span>
+                <i class="fas fa-briefcase" aria-hidden="true"></i>
             </a>
-            <a href="#" id="app">
-                <img id="app-grass" src="images/7.webp" alt="grass">
-                <img id="app-grass2" src="images/7.webp" alt="grass">
-                <img id="app-mobile" src="images/35.webp" alt="mobile">
-                <p>Not ordinary app for not ordinary photos</p>
+            <a href="#about" class="nav-item">
+                <span>About</span>
+                <i class="fas fa-pen" aria-hidden="true"></i>
             </a>
-            <a href="#" id="shirt-box">
-                <p>May the 4th be with you</p>
+            <a href="#contact" class="nav-item">
+                <span>Contact</span>
+                <i class="fas fa-file-alt" aria-hidden="true"></i>
             </a>
-            <a href="#" id="wiki">
-                <img id="wiki-big" src="images/28.webp" alt="wiki">
-                <img id="wiki-small" src="images/28.webp" alt="wiki">
-                <p>Forgotten wikipedia articles</p>
-            </a>
+        </nav>
+
+        <div class="time-badge" id="timeBadge" aria-label="Current local time">
+            <span id="timeText">--:--</span>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero / Title Section -->
+        <section class="hero-section">
+            <h1 class="hero-title">
+                <span class="font-script">the</span> INSTRUMENT DESIGN <span class="font-script">studio</span>
+            </h1>
+
+            <div class="hero-intro">
+                <div class="intro-media">
+                    <img src="images/20.webp" alt="Studio branding art" class="intro-img">
+                </div>
+                <div class="intro-content">
+                    <p class="intro-description">
+                        The Instruments, a fresh design studio vibing out of London. We hook you up with killer
+                        branding, turn your design dreams into reality, and build modern digital experiences.
+                    </p>
+                    <a href="#contact" class="cta-pill">
+                        <span>Work with us</span>
+                        <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Showcase Cards Grid -->
+        <section class="portfolio-grid" id="work">
+            <!-- Card 1: Bitcoin Web3 -->
+            <article class="card card-bitcoin">
+                <div class="card-media">
+                    <img src="images/2.webp" alt="Cryptocurrency coin" class="coin-img coin-1">
+                    <img src="images/24.webp" alt="Center coin" class="coin-img coin-2">
+                    <img src="images/4.webp" alt="Floating coin" class="coin-img coin-3">
+                </div>
+                <p class="card-caption">The future of Web3 on Bitcoin</p>
+            </article>
+
+            <!-- Card 2: App Mockup -->
+            <article class="card card-app">
+                <div class="card-media">
+                    <img src="images/7.webp" alt="" class="grass-decor grass-top" aria-hidden="true">
+                    <img src="images/7.webp" alt="" class="grass-decor grass-bottom" aria-hidden="true">
+                    <img src="images/35.webp" alt="Mobile app UI" class="mobile-preview">
+                </div>
+                <p class="card-caption">Not ordinary app for not ordinary photos</p>
+            </article>
+
+            <!-- Card 3: Merch Animation -->
+            <article class="card card-merch" id="shirtCard">
+                <div class="card-overlay"></div>
+                <p class="card-caption">May the 4th be with you</p>
+            </article>
+
+            <!-- Card 4: Wiki Project -->
+            <article class="card card-wiki">
+                <div class="card-media">
+                    <img src="images/28.webp" alt="Wikipedia Globe background" class="wiki-big">
+                    <img src="images/28.webp" alt="Wikipedia Logo preview" class="wiki-small">
+                </div>
+                <p class="card-caption">Forgotten wikipedia articles</p>
+            </article>
+        </section>
+
+        <!-- Studio Origin & Statements -->
+        <section class="manifesto-section" id="about">
+            <div class="origin-tag">
+                <span>SINCE 2017</span>
+                <p class="font-script">We are award winning design studio</p>
+            </div>
+
+            <h2 class="huge-location">FROM LONDON, UK.</h2>
+
+            <p class="manifesto-lead font-script">
+                We hold the conviction that excellent design transcends mere appearance — it serves as a vital medium
+                for communication and engagement.
+            </p>
+        </section>
+
+        <!-- Team Showcase -->
+        <section class="team-section">
+            <div class="team-container">
+                <article class="team-member member-left">
+                    <img src="images/25.webp" alt="Zara Kennedy" class="team-avatar">
+                    <h4 class="member-name">ZARA KENNEDY</h4>
+                    <span class="member-role font-script">Founder</span>
+                </article>
+
+                <article class="team-member member-center">
+                    <img src="images/9.webp" alt="Riley Howells" class="team-avatar">
+                    <h4 class="member-name">RILEY HOWELLS</h4>
+                    <span class="member-role font-script">Developer</span>
+                </article>
+
+                <article class="team-member member-right">
+                    <img src="images/27.webp" alt="Lily Thompson" class="team-avatar">
+                    <h4 class="member-name">LILY THOMPSON</h4>
+                    <span class="member-role font-script">Art Director</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- Ticker / Watermark -->
+        <div class="credit-banner">
+            <span>DESIGN BY MAHDI</span>
         </div>
 
-    </div>
-    <div id="from">
-        SINCE 2017
-        <p>We are award winning design studio</p>
-    </div>
+        <!-- Capabilities List -->
+        <section class="capabilities-section">
+            <div class="section-badge">
+                <h3 class="font-script">Our Capabilities</h3>
+                <div class="shimmer-line"></div>
+            </div>
 
-    <div id="loc">
-        FROM LONDON, UK.
-    </div>
-    <div id="under-loc">
-        We hold the conviction that excellent design transcends mere appearance - it serves as a vital medium for communication and engagement.
-    </div>
+            <div class="capabilities-columns">
+                <div class="capability-col">
+                    <a href="#work">Web design</a>
+                    <a href="#work">Product design</a>
+                    <a href="#work">UX &amp; UI design</a>
+                    <a href="#work">Art direction</a>
+                </div>
+                <div class="capability-col">
+                    <a href="#work">Visual design</a>
+                    <a href="#work">Ecommerce</a>
+                    <a href="#work">Back-end</a>
+                    <a href="#work">Front-end</a>
+                    <a href="#work">Responsive</a>
+                </div>
+            </div>
+        </section>
+    </main>
 
-    <div class="images-box">
-        <div>
-            <div id="image-item1" class="images-item">
-                <img src="images/25.webp" alt="human" class="image">
-                <p>ZARA KENNEDY</p>
-                <span>Founder</span>
-            </div>
-            <div id="image-item3" class="images-item">
-                <img src="images/9.webp" alt="human" class="image">
-                <P>RILEY HOWELLS</P>
-                <span>Developer</span>
-            </div>
-            <div id="image-item2" class="images-item">
-                <img src="images/27.webp" alt="human" class="image">
-                <P>LILY THOMPSON</P>
-                <span>Art Director</span>
-            </div>
+    <!-- Footer -->
+    <footer class="studio-footer" id="contact">
+        <div class="footer-hero-text">
+            <p><span>Hello</span> at <span>instrument</span> dot <span>COM</span></p>
         </div>
-    </div>
 
-    <div id="sponsors">
-        <p>DESIGN BY MAHDI</p>
-    </div>
-    <div class="capabilities">
-        <div class="animated-paragraph">
-            <h3>Our Capabilities</h3>
-            <div class="light-strip"></div>
-        </div>
-        <div>
-            <div>
-                <a href="#">Web design</a>
-                <a href="#">Product design</a>
-                <a href="#">Product design</a>
-                <a href="#">UX & UI design</a>
-                <a href="#">Art direction</a>
-            </div>
-            <div>
-                <a href="#">Visual design</a>
-                <a href="#">Ecommerce</a>
-                <a href="#">Back-end</a>
-                <a href="#">Front-end</a>
-                <a href="#">Responsive</a>
-            </div>
-        </div>
-    </div>
+        <a href="mailto:hello@instrument.com" class="cta-pill footer-cta">
+            <span>Get in touch</span>
+            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+        </a>
 
-    <div class="footer">
-        <p><span>Hello</span> at <span>instrument</span> dot <span>COM</span></p>
-        <a href="#" class="wwu-btn" id="btn-footer">Get in touch <i class="fas fa-long-arrow-alt-right"></i></a>
-        <div>
+        <nav class="footer-links" aria-label="Footer Navigation">
             <a href="#">About</a>
             <a href="#">Careers</a>
             <a href="#">Privacy Policy</a>
-            <a href="#">Instagram</a>
-            <a href="#">Linkedin</a>
-            <a href="#">Dribbble</a>
-        </div>
-        <img src="images/13.webp" alt="box">
-    </div>
+            <a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+            <a href="https://linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://dribbble.com" target="_blank" rel="noreferrer">Dribbble</a>
+        </nav>
+    </footer>
 
     <script src="app.js"></script>
 </body>
+
 </html>
